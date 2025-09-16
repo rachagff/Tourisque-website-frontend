@@ -1,0 +1,191 @@
+
+/* section header blog page start here */
+
+.home .home-box .header-blog{
+    max-width: 100%;
+    width: 100%;
+    height: 650px;
+    background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)), url("../img/bloger-01.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:100%;
+    display: flex;
+    justify-content: space-between;
+} 
+
+.header-blog .img-content{
+    width: 40%;
+    height: 90%;
+    margin:0px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-blog .img-content .bg-img{
+       width: 210px;
+       height: 210px;
+}
+.header-blog .img-content .deco-img{
+    width: 160px;
+    height: 60px;
+    margin-left: -120px;
+    margin-top: -50px;
+}
+.header-blog .content{
+    width: 50%;
+    height: 100%;
+    margin:0px 20px;
+    padding:20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.header-blog .content .content-button{
+    margin-top: -80px;
+    width: 450px;
+    height: 45px;
+    background:#000;
+    opacity: 50%;
+    display: flex;
+    padding: 7px 20px;
+}
+
+.header-blog .content .content-button a{
+    width: 115px;
+    height: 30px;
+    background-color: #fff;
+    color: #004047;
+    padding:5px  10px;
+    margin-left: 35px;
+    font-weight: 600;
+}
+
+.header-blog .content .content-button a i{
+    margin-left: 10px;
+}
+.header-blog .content .content-button h4{
+    font-size: 16px;
+    color: #fff;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 5px;
+    letter-spacing: 1px;
+}
+.header-blog .content h1{
+    font-size: 3.5rem;
+    max-width: 50rem;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-top: 5px;
+    margin-bottom: 2rem;  
+    letter-spacing: 2px;
+}
+.header-blog .content h2{
+    font-size: 3.5rem;
+    max-width: 20rem;
+    color: gold;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-top: 10px;
+    margin-bottom: 2rem;  
+    letter-spacing: 2px;
+}
+.header-blog .content p{
+    color: #eee;
+    font-weight: 300;
+    max-width: 60rem;
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+}
+
+
+
+
+.home .content h1,
+.home .content h5,
+.home .content p,
+.home .content .search,
+.home .img-content{
+    transform: translate(0, 100px);
+    opacity: 0;
+}
+
+/* section header blog page end here */
+
+section.feadback{
+    margin-top: 1.5rem;
+    padding-bottom: 5rem;
+}
+.feadback .container{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+   /*  align-items: center;
+    flex-direction: column;  */
+}
+
+.feadback .container h1{
+    max-width: 40rem;
+    font-size: 3.5rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+.feadback .container img{
+    width: 210px;
+    height: 70px;
+    margin-top: -70px;
+    transform: rotate(365deg);
+}
+.feadback .voices{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 0 3rem;
+   
+}
+.feadback .voices .voice{
+    flex: 1 0 437px;
+    background: transparent;
+    padding: 2rem;
+ 
+   
+}
+.feadback .voices .voice img{
+    width: 100%;
+    height: 280px;
+    border-radius: .8rem;
+}
+
+
+.feadback .voices .voice .detail{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.feadback .voices .voice .detail li{
+    list-style: none;
+}
+.feadback .voices .voice .detail li:first-child{
+    font-size: 1.4rem;
+    color: #000;
+    font-weight: 600;
+}
+
+.feadback .voices .voice p{
+    margin-top: 1rem;
+
+}
+
+.feadback .container .label,
+.feadback .container .heading,
+.feadback .container .paragraph{
+    transform: translate(0, 30px);
+    opacity: 0;
+}
+.feadback .voices .voice{
+    transform: translate(0, 100px);
+    opacity: 0;
+}

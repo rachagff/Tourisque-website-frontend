@@ -1,0 +1,240 @@
+/* media section start here */
+
+@media (max-width:1650px){
+    section.travel{
+        padding:  3rem;
+    }
+}
+@media (max-width:1340px){
+    html{
+        font-size: 70%;
+    }
+    .img-content img{
+        height: 450px;
+        margin-top: 10px;
+      }
+    section.travel{
+        padding:  4rem;
+    }
+}
+
+@media (max-width:1110px){
+    html{
+        font-size: 65%;
+    }
+
+    .img-content{
+        display: none;
+      }
+    
+      .home .home-box .content{
+        padding: 2rem;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .home .home-box .content h1,
+    .home .home-box .content p,
+    .home .home-box .content .search{
+        margin-left: 0px;
+    }
+
+    section.travel{
+        padding:  2rem;
+    }
+    
+.header-blog .img-content{
+    display: none;
+}
+.header-blog .content{
+    width: 100%;
+    height: 100%;
+    margin:0px 20px;
+    padding:20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+}
+@media (max-width:1040px){
+    .home .home-box .img-background{
+        background: linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.1)), url("../img/nav/home-img-bg02.jpg");
+        background-repeat: no-repeat;
+        background-size:cover;
+        background-position: center;
+       
+    }
+   .home .home-box nav{
+     padding: 0 1rem;
+   }
+   .home .home-box nav .menu ul{
+     gap: 2rem;
+   }
+   .home .home-box nav .menu ul li a{
+     font-size: 15px;
+  }
+  .home .home-box nav .singup-login a{
+    width: 90px;
+    height: 35px;
+    font-size: 14px;
+    padding: 10px;
+  }
+  .home .home-box nav .singup-login a.singin{
+    padding: .7rem 1.5rem;
+}
+
+.home .home-box nav .singup-login a.login{
+   padding: .7rem 2.3rem;
+}
+
+
+}
+
+
+
+@media (max-width:910px){
+
+    .travel .containers{
+        flex-direction: column;
+        padding: 4rem 0;
+        gap: 2rem;
+    }
+    .travel .containers .boxes{
+        max-width: 50rem;
+    }
+    .travel .containers .boxes img{
+        height: 7rem;
+        margin-bottom: 1rem;
+   }
+   .travel .containers .boxes h4{
+       font-size: 2rem;
+       font-weight: 600;
+       margin-bottom: 1rem;
+   }
+   .travel .containers .boxes p{
+       font-size: 1.5rem;
+   }
+   .boxes .content-card{
+      background: transparent;
+      box-shadow: none;
+   }
+   .boxes .card-boxe{
+    display: none;
+   }
+   section.destination{ 
+    padding: 0rem 4rem;
+}
+   .destination .containers .container-box{
+    flex-direction: column;
+    align-items: flex-start;
+   }
+
+   .destination .containers .container-box .heading{
+    max-width: 50rem;
+}
+.destination .containers .container-box .content{
+    max-width: 45rem;
+}
+
+section.featured{
+    padding: 0rem 4rem;
+}
+section.article{
+    padding: 0rem 4rem;
+}
+
+
+}
+@media (max-width:789px){
+    .heading{
+        font-size: 2rem;
+    }
+
+    .home .home-box nav{
+        padding: 0px 3rem;
+    }
+    .home .home-box nav .menu{
+        display: none;
+    }
+    .home .home-box nav .logo .bare{
+        display: block;
+    }
+    .home .home-box nav .menu.active{
+        display: block;
+        position: absolute;
+        left: -1.5rem;
+        top: -1.5rem;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0,0,0,.9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 3rem;
+    }
+    .home .home-box nav .menu .close{
+        display: block;
+        position: absolute;
+        left: 90%;
+        top: 3rem;
+        cursor: pointer;
+        color: var(--white-color);
+        font-size: 3rem;
+    }
+    .home .home-box nav .menu .close:hover{
+        color: rgb(255 255 255/40%);
+    }
+    .home .home-box nav .menu ul{
+        flex-direction: column;
+        font-size: 1.3rem;
+        gap: 5rem;
+       
+        align-items: center;
+    }
+    .home .home-box nav .menu ul li a{
+        left: 50%;
+        color: #fff;
+    }
+    .home .home-box nav .menu ul li a:hover{
+        color: #004047;
+    }
+    .destination .containers .container-box .content{
+        font-size: 1rem;
+    }
+    footer .footer-content .container{
+        flex-direction: column;
+        padding: 0rem 4rem;
+    }
+}
+@media (max-width:607px){
+    .home .home-box .content h1{
+        font-size: 2.5rem;
+        color:#fff;
+        font-weight: 600;
+    }
+    .home .home-box .content p{
+        font-size: 1.8rem;
+        color:#fff;
+        font-weight: 500;
+    }
+
+}
+@media (max-width:454px){
+    .travel h2{
+        font-size: 30px;
+    }
+    .article .container .latest-article,
+    .article .container .more-article{
+        width: 100%;
+        flex: 1 0 250px;
+    }
+    .article .container .more-article .box img{
+        width: 100px;
+        height: 85px;
+    }
+    
+}
+
+/* media section end here */
